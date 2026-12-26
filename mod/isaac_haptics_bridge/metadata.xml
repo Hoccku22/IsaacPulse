@@ -1,0 +1,8 @@
+<metadata>
+  <name>Isaac Pulse | DualSense</name>
+  <directory>isaac_haptics_bridge</directory>
+  <description>DualSense room lighting, haptics and adaptive triggers for Repentance+. Run IsaacPulse.exe with DSX. Local events only.</description>
+  <version>2.1.0</version>
+  <visibility>Private</visibility>
+  <tag id="Lua" />
+</metadata>
